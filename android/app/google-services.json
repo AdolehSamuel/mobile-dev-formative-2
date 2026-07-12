@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "778500620975",
+    "project_id": "my-catalyst-alu",
+    "storage_bucket": "my-catalyst-alu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:778500620975:android:eb24bbcadc3d91095c0a5a",
+        "android_client_info": {
+          "package_name": "rw.ac.alu.catalyst"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfScg3ETadGHguD_75PRglrRlwAKHUM8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

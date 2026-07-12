@@ -1,0 +1,33 @@
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "my-catalyst-alu",
+          "appId": "1:778500620975:android:eb24bbcadc3d91095c0a5a",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "my-catalyst-alu",
+          "appId": "1:778500620975:ios:0ad1e312b9dfcd945c0a5a",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "my-catalyst-alu",
+          "configurations": {
+            "android": "1:778500620975:android:eb24bbcadc3d91095c0a5a",
+            "ios": "1:778500620975:ios:0ad1e312b9dfcd945c0a5a"
+          }
+        }
+      }
+    }
+  }
+}
